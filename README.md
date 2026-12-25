@@ -1,9 +1,11 @@
+<h1 align="center">Hey there! I'm Harshith 👋</h1>
+
+<h3 align="center">Computer Science Student | Software Developer | Problem Solver</h3>
+
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/senjuily09/senjuily09/main/chat.svg?v=1">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/senjuily09/senjuily09/main/chat.svg?v=1">
-    <img src="https://raw.githubusercontent.com/senjuily09/senjuily09/main/chat.svg?v=1" alt="Dynamic Chat Bubble Profile">
-  </picture>
+  I'm a Computer Science undergraduate at GITAM University, Hyderabad, with a strong interest in software development and technology. I enjoy building applications, exploring new tools, solving problems, and turning ideas into meaningful projects.
+  <br/><br/>
+  I'm passionate about learning, experimenting with different technologies, and continuously improving my development skills.
 </p>
 
 <p align="center">
